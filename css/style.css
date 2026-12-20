@@ -22,6 +22,7 @@
 /* Theme: Light (default) */
 :root,
 [data-theme="light"] {
+    color-scheme: light;
     --bg-color: #fafafa;
     --text-color: #1a1a2e;
     --accent-color: #4f46e5;
@@ -34,6 +35,7 @@
 
 /* Theme: Dark */
 [data-theme="dark"] {
+    color-scheme: dark;
     --bg-color: #0f0f12;
     --text-color: #e5e5e5;
     --accent-color: #818cf8;
@@ -49,6 +51,7 @@
 
 /* Theme: Solarized Light */
 [data-theme="solarized-light"] {
+    color-scheme: light;
     --bg-color: #fdf6e3;
     --text-color: #657b83;
     --accent-color: #b58900;
@@ -71,6 +74,7 @@
 
 /* Theme: Solarized Dark */
 [data-theme="solarized-dark"] {
+    color-scheme: dark;
     --bg-color: #002b36;
     --text-color: #839496;
     --accent-color: #93a1a1;
@@ -266,7 +270,7 @@ main:has(.container-horizontal) {
     border: 1px solid var(--border-color);
     border-radius: 12px;
     padding: 12px;
-    min-width: 160px;
+    min-width: 215px;
     box-shadow: var(--shadow-lg);
     opacity: 0;
     visibility: hidden;
@@ -332,6 +336,52 @@ main:has(.container-horizontal) {
     background: white;
     border-color: white;
     opacity: 1;
+}
+
+/* Default theme pickers (used by Auto mode) */
+.theme-defaults {
+    transition: opacity var(--transition-fast);
+}
+
+.theme-defaults.is-inactive {
+    opacity: 0.65;
+}
+
+.theme-defaults.is-inactive:hover,
+.theme-defaults.is-inactive:focus-within {
+    opacity: 1;
+}
+
+.theme-default-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 6px 10px;
+}
+
+.theme-default-label {
+    font-size: 0.85em;
+    color: var(--text-color);
+    opacity: 0.75;
+}
+
+.theme-default-select {
+    background: var(--code-bg);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    padding: 4px 8px;
+    font-family: var(--font-ui);
+    font-size: 0.85em;
+    cursor: pointer;
+    transition: border-color var(--transition-fast);
+}
+
+.theme-default-select:hover,
+.theme-default-select:focus {
+    border-color: var(--accent-color);
+    outline: none;
 }
 
 /* Main content */
