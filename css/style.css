@@ -433,6 +433,7 @@ main > .container {
 .tools-grid .tool-card:nth-child(6) { animation-delay: 0.35s; }
 .tools-grid .tool-card:nth-child(7) { animation-delay: 0.4s; }
 .tools-grid .tool-card:nth-child(8) { animation-delay: 0.45s; }
+.tools-grid .tool-card:nth-child(9) { animation-delay: 0.5s; }
 
 /* Home page */
 .home-about {
